@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Marrowdeep — Pilot Valley</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div id="objective" title="Current objective"></div>
+  <div id="status"></div>
+  <button id="menuBtn" class="hudBtn">MENU</button>
+  <div id="toast"></div>
+  <div id="joy"><div id="joyKnob"></div></div>
+  <button id="actionBtn"></button>
+  <div id="buildBar">
+    <span id="buildName"></span>
+    <button id="rotateBtn">ROTATE</button>
+    <button id="placeBtn">PLACE</button>
+    <button id="cancelBuildBtn">✕</button>
+  </div>
+</div>
+
+<div id="panel" class="hidden">
+  <div id="panelHead">
+    <div id="tabs"></div>
+    <button id="closePanel">✕</button>
+  </div>
+  <div id="panelBody"></div>
+</div>
+
+<div id="title">
+  <h1>MARROWDEEP</h1>
+  <p>a pickaxe, a valley, and something humming under the stones</p>
+  <button id="playBtn">ENTER THE VALLEY</button>
+  <small>phone: left thumb moves · drag to look &nbsp;|&nbsp; PC: WASD · drag mouse · E use · B build</small>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -18,14 +18,23 @@ Open `index.html` from any static host (GitHub Pages serves this repo
 as-is, no build step). Locally: `python3 -m http.server` then open the page.
 Saves live in the browser on your device; export/import in MENU → Save.
 
-- **Phone:** left thumb moves, drag to look, big button uses what is in front of you.
+- **Phone:** left thumb anywhere moves (push right out to sprint), drag the right side to look, hold the big button to keep chopping, mining or digging. A ring shows what the button will do.
 - **PC:** WASD, drag mouse to look, **E** use, **B** build, **R** rotate, **Shift** run.
 
-Chop wood, build a campfire and forge, smelt copper, raise a shelter with
-solid walls and a real door, put a waterwheel saw on the river, hitch a
-hand cart, and dig into the old mine until you find what is humming.
-Skills grow by doing. Weight matters. Machines queue jobs and work while
-you walk away.
+Chop wood, build a campfire and forge, smelt copper and forge a better
+pickaxe, raise a shelter with solid walls and a real door, put a waterwheel
+saw on the river, hitch a hand cart, and dig into the old mine — depth and
+the hum in the status line point the way. Take the humming crystal back to
+the standing stones: attuning it lightens your pack, brightens the lantern
+and unlocks the crystal lift frame, the first piece of the airship era.
+Skills grow by doing. Weight slows you before it stops you, and digging is
+never blocked by a full pack. The valley regrows out of sight, so it cannot
+be stripped into a dead end. Machines queue jobs (x5, cancellable for a
+refund) and work while you walk away; walls and roofs snap to foundations,
+and anything nearby can be removed for its full materials back.
+
+Models are placeholders on purpose in this phase: the game gets good first,
+then every model gets redone.
 
 ## How it is built
 

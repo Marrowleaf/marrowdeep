@@ -39,3 +39,10 @@ button{font-family:inherit;cursor:pointer}
 #title p{font-style:italic;color:#cfc4a4;margin:8px 16px 22px;text-shadow:0 2px 4px #000}
 #playBtn{background:#3a2c18;color:#ffe9b0;border:2px solid #a8874f;padding:16px 34px;font-size:17px;letter-spacing:.16em;border-radius:3px}
 #title small{margin-top:16px;color:#9c8f6e;padding:0 14px}
+/* floating joystick: the canvas owns the touch, this is only the picture */
+#joy{pointer-events:none;opacity:.55;transition:opacity .15s}
+#joy.live{opacity:1}
+#joy.sprint{border-color:#e9c46a}
+#actionBtn{white-space:pre-line;line-height:1.15;touch-action:none}
+#buildBar button:disabled{opacity:.38}
+#buildName{max-width:46vw;white-space:normal;line-height:1.15}

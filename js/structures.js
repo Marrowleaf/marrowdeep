@@ -99,6 +99,19 @@ export function pieceMesh(type) {
       new T.MeshBasicMaterial({color:0xf0b95c}));
     lamp.position.set(.62,2.25,0); g.add(lamp); g.userData.fire=lamp;
   }
+  else if (type==='liftFrame') {
+    // Placeholder gameplay piece only: four posts, ring beams, crystal cradle.
+    [[-1.7,-1.7],[1.7,-1.7],[-1.7,1.7],[1.7,1.7]].forEach(([x,z])=>box(.22,4.6,.22,wood,x,2.3,z));
+    box(3.8,.2,.22,wood,0,4.55,-1.7); box(3.8,.2,.22,wood,0,4.55,1.7);
+    box(.22,.2,3.8,wood,-1.7,4.55,0); box(.22,.2,3.8,wood,1.7,4.55,0);
+    box(3.2,.18,3.2,planks,0,.18,0);
+    const cradle=new T.Mesh(new T.TorusGeometry(.75,.07,6,14),mat({color:0x3c3c40,flatShading:true}));
+    cradle.rotation.x=Math.PI/2; cradle.position.y=3.5; g.add(cradle);
+    const crys=new T.Mesh(new T.IcosahedronGeometry(.5,0),
+      new T.MeshLambertMaterial({color:0x7fd8c8,emissive:0x1d6a5e,flatShading:true}));
+    crys.position.y=3.5; g.add(crys); g.userData.crystal=crys;
+    g.add(blobShadow(2.1,.3));
+  }
   return g;
 }
 
@@ -109,6 +122,7 @@ export const PIECE_COLLISION = {
   wall:[{x:0,z:0,hw:2,hd:.18}],
   doorWall:[{x:-1.3,z:0,hw:.72,hd:.18},{x:1.3,z:0,hw:.72,hd:.18}],
   roof:[],
+  liftFrame:[{x:-1.7,z:-1.7,r:.28},{x:1.7,z:-1.7,r:.28},{x:-1.7,z:1.7,r:.28},{x:1.7,z:1.7,r:.28}],
 };
 
 // ---------------- the old mine: a diggable grid ----------------
